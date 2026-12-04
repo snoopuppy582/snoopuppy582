@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f2e8">
+  <title>문양 하나 그려보기 · 마지날리아</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./drawing.js"></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="https://github.com/snoopuppy582">← 문건호의 GitHub</a>
+    <header>
+      <p class="project" lang="en">Marginalia</p>
+      <h1>문양 하나 그려보기</h1>
+      <p>종이 위에 마우스나 손가락으로 문양을 그려보세요. 여러 획으로 그려도 됩니다.</p>
+    </header>
+    <div class="desk">
+      <div class="pad">
+        <canvas id="paper" width="640" height="480" aria-label="문양을 그리는 영역">문양을 그리려면 캔버스를 지원하는 브라우저가 필요합니다.</canvas>
+      </div>
+      <section class="panel" aria-labelledby="result-heading">
+        <h2 id="result-heading">판정 결과</h2>
+        <output id="answer" aria-live="polite">그리기를 기다리는 중</output>
+        <p id="mode"></p>
+        <button id="recognize" type="button" disabled>판별하기</button>
+        <div class="edit">
+          <button id="undo" type="button" disabled>한 획 취소</button>
+          <button id="clear" type="button" disabled>다시 그리기</button>
+        </div>
+      </section>
+    </div>
+    <noscript>문양을 그리려면 자바스크립트를 켜주세요.</noscript>
+  </main>
+</body>
+</html>

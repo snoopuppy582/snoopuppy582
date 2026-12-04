@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+:root {
+  color-scheme: light;
+  --ink: #302c25;
+  --secondary: #655f52;
+  --line: #cfc7b6;
+  --accent: #714739;
+  font-family: system-ui, "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: #faf8f2;
+}
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: clamp(22px, 5vw, 56px) clamp(18px, 5vw, 54px); }
+a { color: inherit; text-underline-offset: 4px; }
+.back { color: var(--secondary); font-size: .88rem; }
+header { margin: clamp(32px, 6vh, 66px) 0 26px; }
+.project { margin: 0; font: italic 1.25rem Georgia, serif; color: var(--accent); }
+h1 { font: 600 clamp(2rem, 6vw, 3rem)/1.22 "Batang", "AppleMyungjo", serif; letter-spacing: -.055em; margin: 6px 0 12px; }
+header p:last-child, .panel p { color: var(--secondary); font-size: .95rem; line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+.desk { display: grid; grid-template-columns: minmax(0, 2.15fr) minmax(190px, 1fr); border-block: 1px solid var(--line); }
+.pad { position: relative; background-color: #f6f2e8; background-image: linear-gradient(to right, transparent 9.85%, #ba8d763f 9.85%, #ba8d763f 10%, transparent 10%), repeating-linear-gradient(to bottom, transparent 0 31px, #dcd5c55c 31px 32px); align-self: start; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; touch-action: none; cursor: crosshair; }
+.panel { border-left: 1px solid var(--line); padding: 25px clamp(15px, 2.7vw, 29px); }
+h2 { margin: 0 0 12px; color: var(--secondary); font-size: .82rem; font-weight: 600; }
+output { font: 600 1.35rem/1.55 "Batang", "AppleMyungjo", serif; overflow-wrap: anywhere; }
+.panel p { margin: 7px 0 22px; font-size: .88rem; }
+button { font: inherit; cursor: pointer; touch-action: manipulation; color: var(--ink); }
+#recognize { padding: 11px 19px; font-weight: 650; color: #fffaf0; background: var(--ink); border: 1px solid var(--ink); border-radius: 4px; }
+.edit { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; }
+.edit button { background: transparent; border: 0; padding: 9px 0; font-size: .86rem; text-decoration: underline; text-underline-offset: 4px; }
+button:disabled { opacity: .48; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 3px solid #94593e; outline-offset: 4px; }
+@media (max-width: 650px) {
+  .desk { grid-template-columns: 1fr; }
+  .panel { border-left: 0; border-top: 1px solid var(--line); padding: 16px 0; }
+  .panel p { margin-bottom: 12px; }
+}
