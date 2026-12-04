@@ -1,69 +1,36 @@
-# Geonho Moon
+# 문건호 · Geonho Moon
 
-Software Convergence student at Kyung Hee University.
+경희대학교 소프트웨어융합학과에서 게임과 AI 서비스를 만듭니다.
 
-I build AI-powered product prototypes, immersive media startup projects, Unity-based game systems, and developer tools. I enjoy competition deadlines, open-source maintenance work, and turning rough ideas into deployed demos.
+### 마지날리아
 
-<p align="center">
-  <img alt="AI Product Game Systems" src="https://img.shields.io/badge/AI_%2F_Product_%2F_Game-Systems-111827?style=for-the-badge">
-  <img alt="Open Source" src="https://img.shields.io/badge/Open_Source-46_Merged_Contributions-2EA44F?style=for-the-badge">
-  <img alt="Kyung Hee University" src="https://img.shields.io/badge/Kyung_Hee-University-005BAC?style=for-the-badge">
-  <img alt="Hackathons" src="https://img.shields.io/badge/Hackathons-Awards_%2B_Finalists-F59E0B?style=for-the-badge">
-</p>
+주문을 쓰려면 마우스로 문양을 그립니다. 플레이어가 그린 모양이 전투에서는 스킬이 되고, 퍼즐에서는 답이 됩니다.
 
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
-  <img alt="Unity" src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white">
-  <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white">
-  <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white">
-</p>
+[![두 획을 차례로 그려 X 문양을 완성하는 장면](assets/marginalia-preview.gif)](https://snoopuppy582.github.io/snoopuppy582/)
 
-<table>
-  <tr>
-    <td align="center"><b>COSS Startup 2026</b><br>Immersive Media Excellence Award</td>
-    <td align="center"><b>KHUTHON 2026</b><br>Excellence Award</td>
-    <td align="center"><b>KOAGI AI Content Contest</b><br>Top Prize</td>
-    <td align="center"><b>AIFFEL</b><br>AI Researcher 15th completed</td>
-    <td align="center"><b>46</b><br>merged OSS contributions</td>
-  </tr>
-</table>
+**[문양 하나 그려보기 ↗](https://snoopuppy582.github.io/snoopuppy582/)**
+<br>마지날리아 · 6인 팀장 / 게임 기획·문양 인식 개발
 
-## What I Build
+교내 예술적인 소프트웨어 프로젝트 공모전 대상(실감미디어) · BGU 심사위원상 · 전국 실감미디어 경진대회 우수상(COSS협의회장상)
 
-<table>
-  <tr>
-    <td><b>AI and data products</b><br>Recommendation flows, evaluation workflows, and research tools around generated media.</td>
-    <td><b>Game and interactive systems</b><br>Unity development, 2.5D game systems, 3D web experiences, and Azure-backed workflows.</td>
-  </tr>
-  <tr>
-    <td><b>Developer reliability</b><br>Tests, CI fixes, schema behavior, docs, and small changes that reduce maintenance friction.</td>
-    <td><b>Product prototypes</b><br>Fast MVPs with enough structure to deploy, demo, and iterate with real users.</td>
-  </tr>
-</table>
+### 다른 프로젝트
 
-## Recognition and Programs
+| 프로젝트 | 맡은 일 |
+| --- | --- |
+| [이어집](https://ieojip-vr-demo.vercel.app/) | 팀장으로 대학가 원룸을 VR로 둘러보고 방문할 집을 고르는 서비스를 기획하고 웹 시제품을 개발·배포했습니다. Let's Go! COSS 스타트업 경진대회 최우수상. |
+| [이어줄게](https://ieojulge.vercel.app/) | 팀장으로 첨성대 3D 체험과 AI 이미지 창작을 잇는 서비스를 기획하고 웹 개발·배포·발표를 맡았습니다. 경희대학교 AI·SW 해커톤 KHUTHON 우수상. |
+| [소리결](https://play.google.com/store/apps/details?id=com.snoopuppy582.aivoicedetector) | 사람과 AI의 음성을 분석해 KCC에서 발표하고, 음성 분석 기능부터 안드로이드 앱 개발과 구글 플레이 출시까지 혼자 맡았습니다. |
 
-| Year | Recognition | Notes |
-| --- | --- | --- |
-| 2026 | "Let's Go!" COSS Startup Competition, Immersive Media Track Excellence Award | Placed 2nd as team lead; led presentation, implementation, and video editing/production. |
-| 2026 | KHUTHON Excellence Award | Led planning, development, and presentation for [Ieojulge](https://ieojulge.vercel.app/). [Repository](https://github.com/snoopuppy582/khuthon_chuchuss) |
-| 2025-2026 | [AIFFEL AI Researcher 15th](https://aiffel.io/airesearcher) | Completed a 6-month AI research program. |
-| 2025 | [Korea Arboreta and Gardens Institute AI Content Contest](https://koagi.or.kr/contents/dynamicDetail?menuId=M0024&upMenuId=M0007&s0&pagePerNo=10&searchCD=field03&keyword=%ED%85%90%EC%B8%A0&postNo=4407) Top Prize | AI content competition run by KOAGI. |
+### 오픈소스
 
-## Selected Open Source Work
+[NumPy #31985](https://github.com/numpy/numpy/pull/31985)에서 큰 인덱스 배열을 좌표로 바꿀 때 조용히 잘못된 값이 나오는 문제를 고쳤습니다. 내부 반복자의 C 코드를 수정하고 회귀 테스트 두 건을 추가했습니다.
 
-I keep this list focused on merged work.
+<details>
+<summary>다른 오픈소스 기여 보기</summary>
 
 | Project | Contribution |
 | --- | --- |
 | `evanw/esbuild` | Fixed CSS minification that removed a required leading nesting selector when another `&` appeared inside `:not()` or `:is()`. [#4500](https://github.com/evanw/esbuild/pull/4500) |
-| `numpy/numpy` | Fixed silent coordinate corruption in large buffered `unravel_index` workloads by invalidating a stale iterator stride specialization. [#31985](https://github.com/numpy/numpy/pull/31985) |
 | `open-multi-agent/open-multi-agent` | Fixed detached POSIX descendant cleanup when the direct child exits before stream closure, backed by a lifecycle regression and 1,392 full Linux tests. [#390](https://github.com/open-multi-agent/open-multi-agent/pull/390) |
 | `AcademySoftwareFoundation/rez` | Fixed PowerShell exit-status handling that could overwrite `$?` and treat a failed command as successful. [#2109](https://github.com/AcademySoftwareFoundation/rez/pull/2109) |
 | `sktime/sktime` | Extended PAA and FeatureSelection estimator coverage with distinct, validated test parameter sets. [#10231](https://github.com/sktime/sktime/pull/10231), [#10232](https://github.com/sktime/sktime/pull/10232) |
@@ -82,39 +49,16 @@ I keep this list focused on merged work.
 | `razbuild/raztint` | Added ANSI background color helpers with tests and docs. [#5](https://github.com/razbuild/raztint/pull/5) |
 | `NugrahaPancaWibisana/floe` | Added offline unit coverage for finance helpers and edge behavior. [#34](https://github.com/NugrahaPancaWibisana/floe/pull/34) |
 
-## Product and Research Work
+</details>
 
-<table>
-  <tr>
-    <td>
-      <a href="https://ieojulge.vercel.app/"><b>Ieojulge</b></a><br>
-      Culture-tech MVP awarded the KHUTHON 2026 Excellence Award. I led planning, development, and presentation.
-      <br><a href="https://github.com/snoopuppy582/khuthon_chuchuss">Repository</a>
-    </td>
-    <td>
-      <a href="https://scentlore.kr"><b>ScentLore</b></a><br>
-      High-end perfume wiki and community platform built around recommendation and taste discovery.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Marginalia</b><br>
-      Private 2.5D hybrid puzzle game project. Team lead, Unity development, and Azure-backed workflow.
-    </td>
-    <td>
-      <b>AI-generated video/audio quality research</b><br>
-      Research submitted to Korea Computer Congress 2026 on signal-quality degradation in generated media.
-    </td>
-  </tr>
-</table>
+<details>
+<summary>교육과 그 밖의 활동</summary>
 
-## Competition Projects
-
-I like building under real deadlines, especially when the work mixes AI, product decisions, and visible prototypes.
+- 아이펠 AI 리서치 KDT 6개월 수료
+- 한국수목원정원관리원 AI 콘텐츠 공모전 최우수상
 
 | Event | Result | Role | Link |
 | --- | --- | --- | --- |
-| "Let's Go!" COSS Startup Competition | Immersive Media Track, 2nd Place / Excellence Award | Team lead, presentation, implementation, video editing and production | [Repository](https://github.com/snoopuppy582/ieojip-vr-demo) / [Event](https://enter.pcu.ac.kr/kor/article/Notify_1/1311508241?pageIndex=247) |
 | 2030 Unification Hackathon | Finalist, 4th place | Frontend and deployment | [Repository](https://github.com/snoopuppy582/douri-unification-hackathon-react-tailwind) |
 | Honam ICT Coding Challenge Hackathon | 7th / 50 teams | Solo planning, full-stack development, TensorFlow tuning, presentation | [Prototype](https://jejurecycle-h18ft7h8h-snoopuppy582s-projects.vercel.app/) / [Renewal](https://jejurecycle.vercel.app/) |
 | BDACS Blockchain Ideathon | Finalist | Solo planning, prototype, presentation | [Event](https://www.bdacs.co.kr/en/news/BDACS%201DAY%20Ideathon) |
@@ -122,14 +66,6 @@ I like building under real deadlines, especially when the work mixes AI, product
 | DACON Scam & Phishing Prevention Challenge | Submitted | React AI logic, search AI logic, DB/server integration | [Demo](https://www.youtube.com/watch?v=my0cum_Loy8&t=19s) |
 | Kyung Hee Lockathon | Participant | React Native frontend development | - |
 
-## GitHub Signal
+</details>
 
-<p align="center">
-  <img alt="GitHub contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=snoopuppy582&theme=github-compact&hide_border=true&area=true">
-</p>
-
-<p align="center">
-  <img alt="GitHub profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=snoopuppy582&theme=github">
-</p>
-
-Contact: <a href="mailto:mnb0968@naver.com">mnb0968@naver.com</a>
+[2026년 GitHub 활동을 3D 도시로 보기](https://aprilnh7.github.io/gitcity/?user=snoopuppy582&range=2026&theme=neon) · [이메일](mailto:mnb0968@naver.com)
